@@ -2,10 +2,10 @@
 export type { Props } from './Props';
 
 let { title, ...props } = {
-  'clip-rule': 'evenodd',
-  'fill-rule': 'evenodd',
-  'stroke-linecap': 'round',
-  'stroke-linejoin': 'round',
+  'clip-rule': 'evenodd' as const,
+  'fill-rule': 'evenodd' as const,
+  'stroke-linecap': 'round' as const,
+  'stroke-linejoin': 'round' as const,
   'stroke-miterlimit': '1.5',
   title: 'Light bulb',
   viewBox: '0 0 32 32',

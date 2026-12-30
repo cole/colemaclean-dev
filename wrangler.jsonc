@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "colemaclean-dev",
-  "compatibility_date": "2026-08-01",
+  "compatibility_date": "2026-12-30",
   "assets": {
     "directory": "./dist",
     "html_handling": "auto-trailing-slash",

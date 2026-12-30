@@ -2,9 +2,9 @@
 export type { Props } from './Props';
 
 let { title, ...props } = {
-  'clip-rule': 'evenodd',
-  'fill-rule': 'evenodd',
-  'stroke-linejoin': 'round',
+  'clip-rule': 'evenodd' as const,
+  'fill-rule': 'evenodd' as const,
+  'stroke-linejoin': 'round' as const,
   'stroke-miterlimit': '2',
   title: 'Wave 5',
   viewBox: '0 0 32 32',
